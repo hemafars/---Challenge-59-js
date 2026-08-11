@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <!-- 
+  🎯 Challenge 59 ⭐⭐⭐⭐⭐⭐
+نظام شراء السيارات
+📝 فكرة المشروع
+حساب قيمة شراء سيارة بالتقسيط.
+📥 المدخلات
+اسم العميل.
+سعر السيارة.
+مقدم الدفع.
+عدد سنوات التقسيط.
+📌 المطلوب
+احسب المبلغ المتبقي.
+احسب قيمة القسط السنوي.
+إذا كان المقدم أقل من 20% من سعر السيارة أضف رسوم إدارية 5000.
+احسب التكلفة النهائية.
+⚠️ الشروط
+المقدم لا يزيد عن سعر السيارة.
+عدد السنوات أكبر من صفر.
+📤 المخرجات
+Customer
+Car Price
+Down Payment
+Remaining
+Annual Installment
+Administrative Fees
+Final Cost
+💡 مثال
+Car Price = 500000
+Down Payment = 50000
+Years = 5 -->
+</body>
+<script>
+  console.log("نظام شراء السيارات");
+  // اسم العميل
+  let customerName = "hema";
+  // سعر السيارة
+  let carPrice = 100000;
+  // مقدم الدفع
+  let downPayment = 10000;
+  // عدد سنوات التقسيط
+  let numberOfYearsOfInstallments = 10;
+  // المبلغ المتبقي
+  let remainingAmount = carPrice - downPayment
+  // قيمة القسط السنوي
+  let annualInstallmentValue = remainingAmount / numberOfYearsOfInstallments
+  // رسوم إدارية
+  let administrativeFees = 0
+  if (downPayment < carPrice * 0.20) {
+    administrativeFees = 5000
+  }
+  let calculateTheFinalCost = annualInstallmentValue * numberOfYearsOfInstallments + administrativeFees
+
+  console.log(`المبلغ المتبقي : ${remainingAmount}`)
+  console.log(`قيمة القسط السنوي : ${annualInstallmentValue}`)
+  console.log(`رسوم إدارية : ${administrativeFees}`)
+  console.log(`التكلفة النهائية : ${calculateTheFinalCost}`)
+
+</script>
+
+</html>
